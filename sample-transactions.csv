@@ -1,0 +1,11 @@
+id,userId,amount,currency,timestamp,location,device,ipAddress,merchantName,category
+TXN001,USER123,150.50,USD,2024-01-15T10:30:00Z,New York US,iPhone 14,192.168.1.1,Amazon,Shopping
+TXN002,USER456,2500.00,USD,2024-01-15T11:45:00Z,London UK,MacBook Pro,10.0.0.1,Apple Store,Electronics
+TXN003,USER789,45.99,USD,2024-01-15T12:15:00Z,Tokyo JP,Samsung Galaxy,172.16.0.1,Starbucks,Food
+TXN004,USER123,3500.00,USD,2024-01-15T14:20:00Z,Mumbai IN,Windows PC,192.168.2.1,Best Buy,Electronics
+TXN005,USER456,89.99,USD,2024-01-15T15:30:00Z,Paris FR,iPad Pro,10.0.1.1,McDonald's,Food
+TXN006,USER789,1200.00,USD,2024-01-15T16:45:00Z,Berlin DE,iPhone 14,172.16.1.1,Walmart,Shopping
+TXN007,USER123,55.00,USD,2024-01-15T17:00:00Z,Sydney AU,Android Tablet,192.168.3.1,Shell Gas,Gas
+TXN008,USER456,4500.00,USD,2024-01-15T18:30:00Z,Toronto CA,MacBook Pro,10.0.2.1,Target,Shopping
+TXN009,USER789,25.50,USD,2024-01-15T19:15:00Z,New York US,iPhone 14,172.16.2.1,Starbucks,Food
+TXN010,USER123,750.00,USD,2024-01-15T20:00:00Z,London UK,Samsung Galaxy,192.168.4.1,Amazon,Shopping
